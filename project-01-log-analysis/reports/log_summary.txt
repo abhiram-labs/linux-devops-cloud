@@ -1,0 +1,23 @@
+=============================================
+          APPLICATION LOG REPORT
+=============================================
+
+Input file: ../sample-data/application.log
+
+Total log entries: 20
+
+Severity Summary:
+INFO: 9
+WARNING: 4
+ERROR: 7
+
+Unique Error Messages:
+      4 Database connection timeout
+      2 Payment gateway unavailable
+      1 API response timeout
+
+Earliest Error Timestamp:
+2026-12-16 08:00:15
+
+Latest Error Timestamp:
+2026-12-16 08:01:30
