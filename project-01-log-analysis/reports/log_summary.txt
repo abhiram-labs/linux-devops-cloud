@@ -2,7 +2,7 @@
           APPLICATION LOG REPORT
 =============================================
 
-Input file: ../sample-data/application.log
+Input file: sample-data/application.log
 
 Total log entries: 20
 

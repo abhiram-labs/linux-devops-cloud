@@ -3,13 +3,13 @@
 if [[ -z "$1" ]]; then
 	echo "Error: Please provide an input log file." >&2
 	echo "Usage: ./generate_log_report.sh <log_file>" >&2
-	echo "Example: ./generate_log_report.sh ../sample-data/application.log" >&2
+	echo "Example: ./scripts/generate_log_report.sh sample-data/application.log" >&2
 	exit 1
 fi
 echo ""
 #LOG_FILE="../sample-data/application.log"
 LOG_FILE="$1"
-REPORT_FILE="../reports/log_summary.txt"
+REPORT_FILE="reports/log_summary.txt"
 
 echo "Log Analyzer started"
 echo ""

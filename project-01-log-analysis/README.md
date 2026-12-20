@@ -10,7 +10,7 @@ A Bash script that analyzes application log files and generates a summary report
 - Finds frequently occurring error messages.
 - Shows the earliest and latest error timestamps.
 - Saves the results in a text report.
-- Handles missing arguments and invalid input files.
+- Handles missing arguments and nonexistent input files.
 
 ## Project Structure
 
@@ -28,19 +28,23 @@ project-01-log-analysis/
 
 ## How to Run
 
-Navigate to the scripts directory:
+Navigate to the project directory:
 
 ```bash
-cd ~/linux-for-devops-cloud/project-01-log-analysis/scripts
+cd ~/linux-for-devops-cloud/project-01-log-analysis
 ```
 
 Run the script:
 
 ```bash
-./generate_log_report.sh ../sample-data/application.log
+./scripts/generate_log_report.sh sample-data/application.log
 ```
 
-The report is saved in the `reports` directory.
+The report is saved in:
+
+```text
+reports/log_summary.txt
+```
 
 ## Commands Used
 
@@ -49,9 +53,14 @@ The report is saved in the `reports` directory.
 ## Testing
 
 Tested with:
+
 - A log file containing different severity levels.
 - A log file without errors.
 - Missing input arguments.
 - A nonexistent input file.
 
-Also checked using `bash -n`, `shellcheck`, and `shfmt`.
+Also checked using:
+
+- `bash -n` for syntax validation.
+- `shellcheck` for potential scripting issues.
+- `shfmt` for code formatting.
